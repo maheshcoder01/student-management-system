@@ -1,6 +1,6 @@
 import type { Student, StudentInput } from "./types";
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/students/';
+const API_URL = (import.meta as any).env?.VITE_API_URL || 'http://127.0.0.1:8000/api/students/'
 
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const response = await fetch(url, {
