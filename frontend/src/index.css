@@ -409,6 +409,37 @@ select.input-error:focus {
   color: var(--text-secondary);
 }
 
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 14px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.admin-login-link {
+  text-decoration: none;
+  color: var(--text-secondary);
+}
+
+.admin-login-link:hover {
+  text-decoration: none;
+  color: var(--primary);
+  border-color: #bfdbfe;
+  background: var(--primary-soft);
+}
+
 /* Dashboard Layout */
 .dashboard-shell {
   min-height: 100vh;

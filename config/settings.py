@@ -52,7 +52,10 @@ ROOT_URLCONF = "config.urls"
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
-        "DIRS": [FRONTEND_DIST_DIR] if FRONTEND_DIST_DIR.exists() else [],
+        "DIRS": [
+            BASE_DIR / "templates",
+            *([FRONTEND_DIST_DIR] if FRONTEND_DIST_DIR.exists() else []),
+        ],
         "APP_DIRS": True,
         "OPTIONS": {
             "context_processors": [

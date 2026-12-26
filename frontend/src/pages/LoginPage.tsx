@@ -147,6 +147,15 @@ export default function LoginPage() {
           <p className="auth-switch">
             Don&apos;t have an account? <Link to="/register">Create an account</Link>
           </p>
+
+          <div className="auth-divider">
+            <span>or</span>
+          </div>
+
+          <a href="/admin/" className="btn btn-secondary btn-full admin-login-link">
+            <ShieldCheck size={16} />
+            <span>Admin Login</span>
+          </a>
         </div>
       </div>
     </div>
