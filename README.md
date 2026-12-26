@@ -4,7 +4,7 @@ A full-stack **Student Management System** built with **React + TypeScript + Vit
 
 ## Links
 
-- **Live Demo (Render):** `https://student-management-system.onrender.com` *(update after deploying on Render)*
+- **Live Demo (Render):** [https://student-management-system-h8r4.onrender.com](https://student-management-system-h8r4.onrender.com)
 - **GitHub Repository:** [https://github.com/maheshcoder01/student-management-system](https://github.com/maheshcoder01/student-management-system)
 
 ## Tech Stack
