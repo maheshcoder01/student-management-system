@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/confirmdialog.tsx","./src/components/protectedroute.tsx","./src/components/studentmodal.tsx","./src/context/authcontext.tsx","./src/pages/dashboardpage.tsx","./src/pages/loginpage.tsx","./src/pages/registerpage.tsx"],"version":"5.9.3"}
