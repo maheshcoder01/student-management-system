@@ -63,16 +63,22 @@ class RegisterSerializer(serializers.Serializer):
 
 
 class LoginSerializer(serializers.Serializer):
-    username = serializers.CharField(required=True)
+    username = serializers.CharField(required=False, allow_blank=True)
+    email = serializers.EmailField(required=False, allow_blank=True)
     password = serializers.CharField(write_only=True, required=True)
 
     def validate(self, attrs):
-        identifier = attrs.get("username", "").strip()
+        identifier = (attrs.get("username") or attrs.get("email") or "").strip()
         password = attrs.get("password", "")
 
+        if not identifier:
+            raise serializers.ValidationError("Please enter your username or email.")
+
         user = authenticate(username=identifier, password=password)
-        if user is None and "@" in identifier:
+        if user is None:
             matched_user = User.objects.filter(email__iexact=identifier).first()
+            if matched_user is None:
+                matched_user = User.objects.filter(username__iexact=identifier).first()
             if matched_user:
                 user = authenticate(username=matched_user.username, password=password)
 
